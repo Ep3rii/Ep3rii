@@ -33,9 +33,12 @@
 </p>
 ### 📊 Estatísticas
  
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ep3rii&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ep3rii&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ep3rii&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+</p>
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ep3rii&theme=tokyonight" alt="Estatísticas do GitHub"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ep3rii&theme=tokyonight" alt="Linguagens mais usadas"/>
 </p>
 ---
  
