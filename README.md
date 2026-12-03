@@ -34,11 +34,11 @@
 ### 📊 Estatísticas
  
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ep3rii&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"/>
+  <img src="https://streak-stats.demolab.com?user=Ep3rii&theme=dark&hide_border=true&locale=pt_BR&timezone=-3&short_numbers=true" alt="Sequência de contribuições"/>
 </p>
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ep3rii&theme=tokyonight" alt="Estatísticas do GitHub"/>
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ep3rii&theme=tokyonight" alt="Linguagens mais usadas"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ep3rii&theme=dark&animation=load" alt="Estatísticas do GitHub"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ep3rii&theme=dark&animation=load" alt="Linguagens mais usadas"/>
 </p>
 ---
  
