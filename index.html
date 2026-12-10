@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Euzébio · Engenharia de Software</title>
+<meta name="description" content="Portfólio de Euzébio (Ep3rii) — estudante de Engenharia de Software em São Luís/MA. Projetos web, Android, PWA e jogos.">
+<meta property="og:title" content="Euzébio · Engenharia de Software">
+<meta property="og:description" content="Projetos web, Android, PWA e jogos — São Luís/MA.">
+<meta property="og:url" content="https://ep3rii.github.io/Ep3rii/">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b0d12'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-size='34' font-weight='700' fill='%2334d399'>E_</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0d12; --bg2:#11141b; --card:#151923; --line:#232a37;
+    --text:#e6e9ef; --muted:#8b93a7; --accent:#34d399; --accent2:#a78bfa;
+    --mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+    --sans:'Space Grotesk',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;
+    background-image:radial-gradient(circle at 15% -10%,rgba(52,211,153,.10),transparent 40%),
+      radial-gradient(circle at 100% 20%,rgba(167,139,250,.08),transparent 35%);}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:rgba(11,13,18,.75);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .logo{font-family:var(--mono);font-weight:700;color:var(--accent)}
+  .logo span{color:var(--muted)}
+  nav ul{display:flex;gap:24px;list-style:none;font-size:.95rem;color:var(--muted)}
+  nav ul a:hover{color:var(--text)}
+
+  header{padding:110px 0 80px}
+  .prompt{font-family:var(--mono);color:var(--accent);font-size:.95rem;margin-bottom:18px}
+  .prompt .cursor{display:inline-block;width:9px;height:1.1em;background:var(--accent);vertical-align:-3px;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.08;font-weight:700;letter-spacing:-.02em}
+  h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{max-width:620px;margin-top:22px;font-size:1.15rem;color:var(--muted)}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:500;border:1px solid var(--line);transition:.2s}
+  .btn svg{width:18px;height:18px}
+  .btn.primary{background:var(--accent);color:#06281c;border-color:var(--accent)}
+  .btn.primary:hover{filter:brightness(1.1)}
+  .btn:not(.primary):hover{border-color:var(--accent);color:var(--accent)}
+
+  section{padding:70px 0;border-top:1px solid var(--line)}
+  .label{font-family:var(--mono);font-size:.85rem;color:var(--accent);margin-bottom:8px}
+  h2{font-size:2rem;letter-spacing:-.01em;margin-bottom:28px}
+
+  .about{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+  .about p{color:var(--muted);margin-bottom:14px;font-size:1.05rem}
+  .about p strong{color:var(--text);font-weight:500}
+  .facts{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;font-family:var(--mono);font-size:.9rem}
+  .facts div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+  .facts div:last-child{border:0}
+  .facts span:first-child{color:var(--muted)}
+  .facts span:last-child{text-align:right}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;transition:.25s}
+  .card:hover{transform:translateY(-4px);border-color:rgba(52,211,153,.5);box-shadow:0 12px 30px -12px rgba(52,211,153,.25)}
+  .card .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+  .card .ico{font-size:1.7rem}
+  .card .kind{font-family:var(--mono);font-size:.75rem;color:var(--accent2);border:1px solid rgba(167,139,250,.35);padding:3px 8px;border-radius:99px}
+  .card h3{font-size:1.25rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.95rem;flex:1}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+  .tags span{font-family:var(--mono);font-size:.72rem;background:var(--bg2);border:1px solid var(--line);padding:3px 8px;border-radius:6px;color:#c3c9d6}
+  .links{display:flex;gap:16px;font-size:.9rem;font-weight:500}
+  .links a{color:var(--accent)}
+  .links a:hover{text-decoration:underline}
+
+  .more{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+  .more a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);transition:.2s}
+  .more a:hover{border-color:var(--accent)}
+  .more b{display:block;font-size:.95rem}
+  .more small{color:var(--muted)}
+
+  .stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+  .stack .group{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .stack h4{font-family:var(--mono);font-size:.85rem;color:var(--muted);font-weight:600;margin-bottom:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips span{padding:6px 12px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);font-size:.9rem}
+  .group.learning{border-style:dashed;border-color:rgba(52,211,153,.45)}
+  .group.learning .chips span{border-color:rgba(52,211,153,.35);color:var(--accent)}
+
+  .contact{text-align:center}
+  .contact p{color:var(--muted);max-width:520px;margin:0 auto 28px;font-size:1.05rem}
+  .contact .cta{justify-content:center}
+
+  footer{padding:30px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-family:var(--mono);font-size:.8rem}
+
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.prompt .cursor{animation:none}}
+  @media (max-width:760px){
+    nav ul{display:none}
+    header{padding:70px 0 50px}
+    .about{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#">ep3rii<span>@github</span></a>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#stack">Tecnologias</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <p class="prompt">~/sao-luis-ma $ whoami<span class="cursor"></span></p>
+    <h1>Olá, eu sou o Euzébio.<br>Crio <em>software que resolve problemas reais.</em></h1>
+    <p class="lead">Estudante de Engenharia de Software, trabalho com infraestrutura no setor público e desenvolvo sistemas web, apps Android, PWAs e até jogos.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projetos">Ver projetos</a>
+      <a class="btn" href="https://github.com/Ep3rii" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+        GitHub
+      </a>
+      <a class="btn" href="https://www.linkedin.com/in/epeeri/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+</header>
+
+<section id="sobre">
+  <div class="wrap about reveal">
+    <div>
+      <p class="label">// sobre mim</p>
+      <h2>Entre a infraestrutura e o código</h2>
+      <p>Trabalho na <strong>SEMAD — Secretaria Municipal de Administração de São Luís</strong>, onde lido com <strong>servidores de domínio</strong> e atendimento. É de lá que vêm muitas das ideias dos meus projetos: ferramentas que tiram trabalho repetitivo das pessoas.</p>
+      <p>Curso <strong>Engenharia de Software</strong> e gosto de construir de ponta a ponta — do banco de dados ao instalador. Também me importo com <strong>privacidade e acessibilidade</strong>: vários dos meus apps funcionam offline e sem coletar dados.</p>
+      <p>Agora estou aprofundando os estudos em <strong>redes de computadores</strong> e <strong>cibersegurança</strong>.</p>
+    </div>
+    <div class="facts">
+      <div><span>local</span><span>São Luís · MA</span></div>
+      <div><span>curso</span><span>Engenharia de Software</span></div>
+      <div><span>trabalho</span><span>SEMAD · Prefeitura de São Luís</span></div>
+      <div><span>foco</span><span>Web · Android · Infra</span></div>
+      <div><span>estudando</span><span>Redes & Cibersegurança</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="wrap">
+    <p class="label">// projetos</p>
+    <h2>Projetos em destaque</h2>
+    <div class="grid">
+
+      <article class="card reveal">
+        <div class="top"><span class="ico">📄</span><span class="kind">sistema web</span></div>
+        <h3>SisDoc</h3>
+        <p>Emissão de DOF e DTC (IPAM, Comissionado e INSS) a partir dos dados funcionais dos servidores, com conferência, geração de PDF e auditoria.</p>
+        <div class="tags"><span>TypeScript</span><span>NestJS</span><span>React</span><span>PostgreSQL</span><span>Playwright</span></div>
+        <div class="links"><a href="https://github.com/Ep3rii/SisDoc" target="_blank" rel="noopener">Código →</a></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="top"><span class="ico">💰</span><span class="kind">app android</span></div>
+        <h3>ContaCerta</h3>
+        <p>Finanças pessoais em português: lançamentos, cartão, relatórios e regra 50/30/20. Sem conta, sem anúncios e sem permissão de internet.</p>
+        <div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Room</span><span>SQLCipher</span></div>
+        <div class="links"><a href="https://ep3rii.github.io/ContaCerta/" target="_blank" rel="noopener">Site →</a><a href="https://github.com/Ep3rii/ContaCerta" target="_blank" rel="noopener">Código →</a></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="top"><span class="ico">🎫</span><span class="kind">desktop · rede local</span></div>
+        <h3>SSC</h3>
+        <p>Sistema de senhas para clínicas: totem de autoatendimento, TV de chamadas com voz, painel de atendimento, agenda e relatórios. Instalador offline para Windows e Linux.</p>
+        <div class="tags"><span>Node.js</span><span>Express</span><span>Socket.IO</span><span>SQLite</span></div>
+        <div class="links"><a href="https://github.com/Ep3rii/SSC/releases/latest" target="_blank" rel="noopener">Download →</a><a href="https://github.com/Ep3rii/SSC" target="_blank" rel="noopener">Código →</a></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="top"><span class="ico">🏢</span><span class="kind">auto-hospedado</span></div>
+        <h3>Nexhub</h3>
+        <p>Intranet auto-hospedada com painel administrativo e construtor visual de páginas, num único pacote para Windows e Linux.</p>
+        <div class="tags"><span>TypeScript</span><span>Hono</span><span>React</span><span>SQLite</span><span>Tailwind</span></div>
+        <div class="links"><a href="https://ep3rii.github.io/nexhub/" target="_blank" rel="noopener">Site →</a><a href="https://github.com/Ep3rii/nexhub" target="_blank" rel="noopener">Código →</a></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="top"><span class="ico">🔊</span><span class="kind">pwa · acessibilidade</span></div>
+        <h3>LTTS</h3>
+        <p>Leitor de texto em voz alta (OCR + TTS) que roda 100% no navegador: câmera, imagens e PDF, offline e instalável.</p>
+        <div class="tags"><span>JavaScript</span><span>Tesseract.js</span><span>Piper TTS</span><span>WebAssembly</span></div>
+        <div class="links"><a href="https://ep3rii.github.io/LTTS/" target="_blank" rel="noopener">Demo →</a><a href="https://github.com/Ep3rii/LTTS" target="_blank" rel="noopener">Código →</a></div>
+      </article>
+
+      <article class="card reveal">
+        <div class="top"><span class="ico">🦆</span><span class="kind">jogo 2d</span></div>
+        <h3>Jump Duck</h3>
+        <p>Plataforma em pixel art: um pato atravessa a fazenda, o brejo e a torre do Rei Gavião para resgatar a Pata. Pulo duplo, cipós, natação, chefes e controles de toque.</p>
+        <div class="tags"><span>Godot 4</span><span>GDScript</span><span>Pixel art</span></div>
+        <div class="links"><a href="https://github.com/Ep3rii/Jump-Duck-Godot" target="_blank" rel="noopener">Código →</a></div>
+      </article>
+
+    </div>
+
+    <div class="more reveal">
+      <a href="https://github.com/Ep3rii/JuntaAi" target="_blank" rel="noopener"><b>🎲 JuntaAí</b><small>Jogos em grupo no celular pela rede local</small></a>
+      <a href="https://github.com/Ep3rii/modelo-site-interno" target="_blank" rel="noopener"><b>🌐 modelo-site-interno</b><small>Intranet React + Vite com WordPress</small></a>
+      <a href="https://github.com/Ep3rii/calculator-some-functions" target="_blank" rel="noopener"><b>🧮 Calculadora</b><small>Python + Tkinter</small></a>
+      <a href="https://github.com/Ep3rii/mario-film-site-project" target="_blank" rel="noopener"><b>🍄 Site do Mario</b><small>Projeto de curso de front-end</small></a>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <p class="label">// tecnologias</p>
+    <h2>Com o que eu trabalho</h2>
+    <div class="stack reveal">
+      <div class="group"><h4>linguagens</h4><div class="chips"><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>Kotlin</span><span>SQL</span><span>GDScript</span></div></div>
+      <div class="group"><h4>web & mobile</h4><div class="chips"><span>React</span><span>Node.js</span><span>NestJS</span><span>Express</span><span>Hono</span><span>Jetpack Compose</span><span>PWA</span></div></div>
+      <div class="group"><h4>dados & infra</h4><div class="chips"><span>PostgreSQL</span><span>SQLite</span><span>Windows Server</span><span>MikroTik</span><span>Git</span></div></div>
+      <div class="group learning"><h4>aprendendo agora</h4><div class="chips"><span>Redes</span><span>Cibersegurança</span><span>Linux</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contact">
+  <div class="wrap reveal">
+    <p class="label">// contato</p>
+    <h2>Vamos conversar?</h2>
+    <p>Aberto a trocar ideias sobre projetos, oportunidades e tecnologia. O melhor caminho é o LinkedIn.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://www.linkedin.com/in/epeeri/" target="_blank" rel="noopener">Falar no LinkedIn</a>
+      <a class="btn" href="https://github.com/Ep3rii" target="_blank" rel="noopener">Ver o GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="ano">2026</span> Euzébio · feito à mão e hospedado no GitHub Pages</div>
+</footer>
+
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
