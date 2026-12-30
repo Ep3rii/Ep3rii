@@ -23,12 +23,12 @@
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| 📄 [**SisDoc**](https://github.com/Ep3rii/SisDoc) | Emissão de DOF e DTC (IPAM, Comissionado e INSS) a partir dos dados funcionais, com conferência, PDF e auditoria | TypeScript · NestJS · React · PostgreSQL |
-| 💰 [**ContaCerta**](https://github.com/Ep3rii/ContaCerta) · [site](https://ep3rii.github.io/ContaCerta/) | App Android de finanças pessoais: lançamentos, cartão, relatórios e regra 50/30/20 — sem conta, sem anúncios e sem internet | Kotlin · Jetpack Compose · Room · SQLCipher |
-| 🎫 [**SSC**](https://github.com/Ep3rii/SSC) · [download](https://github.com/Ep3rii/SSC/releases/latest) | Sistema de senhas para clínicas: totem, TV de chamadas com voz, painel, agenda e relatórios, com instalador offline | Node.js · Express · Socket.IO · SQLite |
-| 🏢 [**Nexhub**](https://github.com/Ep3rii/nexhub) · [site](https://ep3rii.github.io/nexhub/) | Intranet auto-hospedada com painel administrativo e construtor visual, em um pacote para Windows e Linux | TypeScript · Hono · React · SQLite |
+| 📄 **SisDoc** · 🔒 código privado | Emissão de DOF e DTC (IPAM, Comissionado e INSS) a partir dos dados funcionais, com conferência, PDF e auditoria | TypeScript · NestJS · React · PostgreSQL |
+| 💰 **ContaCerta** · 🔒 código privado | App Android de finanças pessoais: lançamentos, cartão, relatórios e regra 50/30/20 — sem conta, sem anúncios e sem internet | Kotlin · Jetpack Compose · Room · SQLCipher |
+| 🎫 **SSC** · 🔒 código privado | Sistema de senhas para clínicas: totem, TV de chamadas com voz, painel, agenda e relatórios, com instalador offline | Node.js · Express · Socket.IO · SQLite |
+| 🏢 **Nexhub** · 🔒 código privado | Intranet auto-hospedada com painel administrativo e construtor visual, em um pacote para Windows e Linux | TypeScript · Hono · React · SQLite |
 | 🔊 [**LTTS**](https://github.com/Ep3rii/LTTS) · [demo](https://ep3rii.github.io/LTTS/) | Leitor de texto em voz alta (OCR + TTS) que roda 100% no navegador — câmera, imagens e PDF, offline | JavaScript · Tesseract.js · Piper TTS · PWA |
-| 🦆 [**Jump Duck**](https://github.com/Ep3rii/Jump-Duck-Godot) | Jogo de plataforma 2D em pixel art: um pato atravessa fazenda, brejo e torre para resgatar a Pata, com chefes e controles de toque | Godot 4 · GDScript |
+| 🦆 **Jump Duck** · 🔒 código privado | Jogo de plataforma 2D em pixel art: um pato atravessa fazenda, brejo e torre para resgatar a Pata, com chefes e controles de toque | Godot 4 · GDScript |
 
 <details>
 <summary><b>Outros projetos</b></summary>
